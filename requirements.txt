@@ -2,4 +2,8 @@ numpy
 pandas
 seaborn
 matplotlib
--e .
+dill
+xgboost
+catboost
+flask
+#-e .
